@@ -1,6 +1,8 @@
-# Streamha browser extension
+<p align="center"><img src="assets/readme-banner.png" alt="Streamha: same frame, same second" width="100%"></p>
 
-Version 1.0.0 · [streamha.fly.dev](https://streamha.fly.dev)
+# <img src="assets/icon-128.png" alt="" width="32" height="32"> Streamha browser extension
+
+Version 1.0.0 · [streamha.fly.dev](https://streamha.fly.dev) · [Releases](https://github.com/NishchayMahor/streamha-extension/releases/latest)
 
 [Streamha](https://streamha.fly.dev) is a free way to watch things together. Make a room, share the link, and everyone's
 video stays in sync, with chat on the side. It plays YouTube, Twitch, Vimeo, direct video and HLS links,
@@ -12,31 +14,22 @@ their own tab; the extension keeps play, pause and seeking in step with the room
 
 The source code is private; this repository distributes the built extension.
 
+## Look
+
+<p align="center">
+  <img src="assets/room.png" width="64%" alt="A Streamha room playing a video, with chat on the side">
+  <img src="assets/popup.png" width="32%" alt="The extension popup syncing a tab to a room">
+</p>
+
 ## Install
 
 The easiest way is the guided page: **[https://streamha.fly.dev/install](https://streamha.fly.dev/install)**.
 
+You can also download the zips from [GitHub Releases](https://github.com/NishchayMahor/streamha-extension/releases/latest) or straight from the
+site ([Chrome](https://streamha.fly.dev/download/streamha-chrome.zip), [Firefox](https://streamha.fly.dev/download/streamha-firefox.zip)).
+
 Store listings for Chrome Web Store, Firefox Add-ons and Edge Add-ons are on the way. Until then, load
 the extension yourself with one of the options below. It takes about a minute.
-
-### Install with your AI agent
-
-If you use an AI agent that can run commands on your computer (Claude Code, Codex, Cursor and so on),
-copy this prompt and paste it in:
-
-```text
-Install the Streamha browser extension for me.
-1. Download https://streamha.fly.dev/download/streamha-chrome.zip
-   (for Firefox, use https://streamha.fly.dev/download/streamha-firefox.zip instead).
-2. Unzip it into a folder I will keep, for example ~/streamha-extension. Do not delete that folder later.
-3. Then walk me through loading it, one step at a time:
-   - Chrome, Edge or Brave: open chrome://extensions (edge://extensions in Edge), turn on
-     Developer mode, click "Load unpacked" and pick the unzipped folder.
-   - Firefox: open about:debugging, click "This Firefox", click "Load Temporary Add-on..." and pick
-     manifest.json inside the unzipped folder.
-4. Tell me to pin the Streamha icon to the toolbar, and remind me that in Firefox a temporary
-   add-on is removed when Firefox restarts.
-```
 
 ### Chrome, Edge or Brave
 
@@ -58,6 +51,51 @@ Keep the folder where it is: the browser loads the extension from it.
 
 Firefox removes temporary add-ons when it restarts, so you will need to load it again after a restart
 until the Firefox Add-ons listing is live. Firefox 128 or newer is required.
+
+## Snippets
+
+### Install with your AI agent
+
+If you use an AI agent that can run commands on your computer (Claude Code, Codex, Cursor and so on),
+copy this prompt and paste it in:
+
+```text
+Install the Streamha browser extension for me.
+1. Download https://streamha.fly.dev/download/streamha-chrome.zip
+   (for Firefox, use https://streamha.fly.dev/download/streamha-firefox.zip instead).
+2. Unzip it into a folder I will keep, for example ~/streamha-extension. Do not delete that folder later.
+3. Then walk me through loading it, one step at a time:
+   - Chrome, Edge or Brave: open chrome://extensions (edge://extensions in Edge), turn on
+     Developer mode, click "Load unpacked" and pick the unzipped folder.
+   - Firefox: open about:debugging, click "This Firefox", click "Load Temporary Add-on..." and pick
+     manifest.json inside the unzipped folder.
+4. Tell me to pin the Streamha icon to the toolbar, and remind me that in Firefox a temporary
+   add-on is removed when Firefox restarts.
+```
+
+### Quick install from the latest release
+
+Chrome, Edge or Brave:
+
+```bash
+curl -LO https://github.com/NishchayMahor/streamha-extension/releases/latest/download/streamha-chrome.zip && unzip streamha-chrome.zip -d ~/streamha-extension
+```
+
+Firefox:
+
+```bash
+curl -LO https://github.com/NishchayMahor/streamha-extension/releases/latest/download/streamha-firefox.zip && unzip streamha-firefox.zip -d ~/streamha-extension
+```
+
+### Clone
+
+Or clone this repository and load its `chrome/` or `firefox/` folder:
+
+```bash
+git clone https://github.com/NishchayMahor/streamha-extension
+```
+
+Then load the folder as described under Chrome or Firefox above.
 
 ## How to use it
 
@@ -87,6 +125,7 @@ talks only to the Streamha server for the room you join. Full details are in the
 
 - App: [https://streamha.fly.dev](https://streamha.fly.dev)
 - Install guide: [https://streamha.fly.dev/install](https://streamha.fly.dev/install)
+- Downloads: [GitHub Releases](https://github.com/NishchayMahor/streamha-extension/releases/latest)
 - Privacy policy: [https://streamha.fly.dev/privacy](https://streamha.fly.dev/privacy)
 - Terms: [https://streamha.fly.dev/terms](https://streamha.fly.dev/terms)
 - Support: [https://streamha.fly.dev/support](https://streamha.fly.dev/support)
