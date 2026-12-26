@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Streamha tab sync",
+  "name": "Streamha",
   "version": "1.0.0",
   "description": "Keep the video in this tab in sync with a Streamha watch party. Runs only on the tab you click it on.",
   "permissions": [
